@@ -97,7 +97,7 @@ Blocks at the edge with WAF, then inspects the SQL that actually ran: RDS logs s
 - **[norqen-ai/mandate-enforcement-llm](https://github.com/norqen-ai/mandate-enforcement-llm/pull/1)**: Add anonymized experiment reproduction code
 - **[norqen-ai/norqen-backend](https://github.com/norqen-ai/norqen-backend/pull/3)**: Ignore local planning documents
 - **[norqen-ai/norqen-backend](https://github.com/norqen-ai/norqen-backend/pull/2)**: Add LLM pacing and rate-limit recovery
-- **[norqen-ai/norqen-backend](https://github.com/norqen-ai/norqen-backend/pull/1)**: Integrate BE research and Omkar provider support into prod
+- **[norqen-ai/norqen-backend](https://github.com/norqen-ai/norqen-backend/pull/1)**: Integrate BE research
 - **[MathiasPaulenko/wavexis-mcp](https://github.com/MathiasPaulenko/wavexis-mcp/pull/26)**: docs: add visual regression testing examples
 - **[MathiasPaulenko/wavexis-mcp](https://github.com/MathiasPaulenko/wavexis-mcp/pull/25)**: docs: add Simplified Chinese and Japanese README translations
 <!-- OSS:END -->
